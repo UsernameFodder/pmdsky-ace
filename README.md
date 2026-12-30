@@ -1,5 +1,8 @@
 # pmdsky-ace
 
+> [!WARNING]
+> **🚧 This repository is under construction.** Content may be missing or lacking polish. This warning will remain until a high-quality standard is reached.
+
 Documentation and tooling for [arbitrary code execution](https://en.wikipedia.org/wiki/Arbitrary_code_execution) (ACE) in _Pokémon Mystery Dungeon: Explorers of Sky_ (EoS).
 
 ## Arbitrary code execution? How?
