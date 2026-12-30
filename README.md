@@ -5,7 +5,7 @@ Documentation and tooling for [arbitrary code execution](https://en.wikipedia.or
 ## Arbitrary code execution? How?
 The North American version of the game has a buffer overflow glitch in Luminous Spring that we can exploit to take control.
 
-See the [overview doc](docs/overview.md) as a starting point if you're interested in the details.
+See the [overview doc](docs/overview.md) as a starting point if you're interested in the details on how it works. If you don't care how it works and just want setup instructions, see [`docs/setups/`](docs/setups/).
 
 ## What's in this repository?
 - [`docs/`](docs/) contains documentation about how the exploit works, prerequisite concepts about the game's internal systems, and other supporting documentation
