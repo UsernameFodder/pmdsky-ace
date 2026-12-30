@@ -27,6 +27,6 @@ Lots of people helped! This section credits the initial work done prior to the c
 - UsernameFodder (lots of stuff)
 - happylappy (lots of stuff)
 - irdkwia (lots of stuff)
-- Adex (credits warp payloads)
+- Adex (credits warp payloads, keyboard input payload mechanism)
 - Frostbyte (initial controller input primary payload)
 - magentarules (testing, first full execution of exploit from a fresh save file)
