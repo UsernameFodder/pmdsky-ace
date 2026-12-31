@@ -1,0 +1,18 @@
+' B'    20 42    tst r0,r4
+'!B'    21 42    tst r1,r4
+'+B'    2b 42    tst r3,r5
+',B'    2c 42    tst r4,r5
+'-B'    2d 42    tst r5,r5
+'.B'    2e 42    tst r6,r5
+'0B'    30 42    tst r0,r6
+'1B'    31 42    tst r1,r6
+'2B'    32 42    tst r2,r6
+'3B'    33 42    tst r3,r6
+'4B'    34 42    tst r4,r6
+'5B'    35 42    tst r5,r6
+'6B'    36 42    tst r6,r6
+'7B'    37 42    tst r7,r6
+'8B'    38 42    tst r0,r7
+'9B'    39 42    tst r1,r7
+':B'    3a 42    tst r2,r7
+'?B'    3f 42    tst r7,r7

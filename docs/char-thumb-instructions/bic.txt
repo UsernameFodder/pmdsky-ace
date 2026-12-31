@@ -1,0 +1,16 @@
+'…C'    85 43    bic r5,r0
+'ŠC'    8a 43    bic r2,r1
+'ŒC'    8c 43    bic r4,r1
+'ŽC'    8e 43    bic r6,r1
+'‘C'    91 43    bic r1,r2
+'’C'    92 43    bic r2,r2
+'“C'    93 43    bic r3,r2
+'”C'    94 43    bic r4,r2
+'šC'    9a 43    bic r2,r3
+'œC'    9c 43    bic r4,r3
+'žC'    9e 43    bic r6,r3
+'ŸC'    9f 43    bic r7,r3
+'¡C'    a1 43    bic r1,r4
+'♂C'    bd 43    bic r5,r7
+'♀C'    be 43    bic r6,r7
+'¿C'    bf 43    bic r7,r7

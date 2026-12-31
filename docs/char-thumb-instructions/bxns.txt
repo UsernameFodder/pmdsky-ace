@@ -1,0 +1,7 @@
+'4G'    34 47    bxns r6
+'DG'    44 47    bxns r8
+'LG'    4c 47    bxns r9
+'TG'    54 47    bxns r10
+'dG'    64 47    bxns r12
+'lG'    6c 47    bxns sp
+'tG'    74 47    bxns lr

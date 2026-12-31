@@ -1,0 +1,444 @@
+'  '    20 20    mov r0,#0x20
+'! '    21 20    mov r0,#0x21
+'+ '    2b 20    mov r0,#0x2b
+', '    2c 20    mov r0,#0x2c
+'- '    2d 20    mov r0,#0x2d
+'. '    2e 20    mov r0,#0x2e
+'0 '    30 20    mov r0,#0x30
+'1 '    31 20    mov r0,#0x31
+'2 '    32 20    mov r0,#0x32
+'3 '    33 20    mov r0,#0x33
+'4 '    34 20    mov r0,#0x34
+'5 '    35 20    mov r0,#0x35
+'6 '    36 20    mov r0,#0x36
+'7 '    37 20    mov r0,#0x37
+'8 '    38 20    mov r0,#0x38
+'9 '    39 20    mov r0,#0x39
+': '    3a 20    mov r0,#0x3a
+'? '    3f 20    mov r0,#0x3f
+'A '    41 20    mov r0,#0x41
+'B '    42 20    mov r0,#0x42
+'C '    43 20    mov r0,#0x43
+'D '    44 20    mov r0,#0x44
+'E '    45 20    mov r0,#0x45
+'F '    46 20    mov r0,#0x46
+'G '    47 20    mov r0,#0x47
+'H '    48 20    mov r0,#0x48
+'I '    49 20    mov r0,#0x49
+'J '    4a 20    mov r0,#0x4a
+'K '    4b 20    mov r0,#0x4b
+'L '    4c 20    mov r0,#0x4c
+'M '    4d 20    mov r0,#0x4d
+'N '    4e 20    mov r0,#0x4e
+'O '    4f 20    mov r0,#0x4f
+'P '    50 20    mov r0,#0x50
+'Q '    51 20    mov r0,#0x51
+'R '    52 20    mov r0,#0x52
+'S '    53 20    mov r0,#0x53
+'T '    54 20    mov r0,#0x54
+'U '    55 20    mov r0,#0x55
+'V '    56 20    mov r0,#0x56
+'W '    57 20    mov r0,#0x57
+'X '    58 20    mov r0,#0x58
+'Y '    59 20    mov r0,#0x59
+'Z '    5a 20    mov r0,#0x5a
+'a '    61 20    mov r0,#0x61
+'b '    62 20    mov r0,#0x62
+'c '    63 20    mov r0,#0x63
+'d '    64 20    mov r0,#0x64
+'e '    65 20    mov r0,#0x65
+'f '    66 20    mov r0,#0x66
+'g '    67 20    mov r0,#0x67
+'h '    68 20    mov r0,#0x68
+'i '    69 20    mov r0,#0x69
+'j '    6a 20    mov r0,#0x6a
+'k '    6b 20    mov r0,#0x6b
+'l '    6c 20    mov r0,#0x6c
+'m '    6d 20    mov r0,#0x6d
+'n '    6e 20    mov r0,#0x6e
+'o '    6f 20    mov r0,#0x6f
+'p '    70 20    mov r0,#0x70
+'q '    71 20    mov r0,#0x71
+'r '    72 20    mov r0,#0x72
+'s '    73 20    mov r0,#0x73
+'t '    74 20    mov r0,#0x74
+'u '    75 20    mov r0,#0x75
+'v '    76 20    mov r0,#0x76
+'w '    77 20    mov r0,#0x77
+'x '    78 20    mov r0,#0x78
+'y '    79 20    mov r0,#0x79
+'z '    7a 20    mov r0,#0x7a
+'… '    85 20    mov r0,#0x85
+'Š '    8a 20    mov r0,#0x8a
+'Œ '    8c 20    mov r0,#0x8c
+'Ž '    8e 20    mov r0,#0x8e
+'‘ '    91 20    mov r0,#0x91
+'’ '    92 20    mov r0,#0x92
+'“ '    93 20    mov r0,#0x93
+'” '    94 20    mov r0,#0x94
+'š '    9a 20    mov r0,#0x9a
+'œ '    9c 20    mov r0,#0x9c
+'ž '    9e 20    mov r0,#0x9e
+'Ÿ '    9f 20    mov r0,#0x9f
+'¡ '    a1 20    mov r0,#0xa1
+'♂ '    bd 20    mov r0,#0xbd
+'♀ '    be 20    mov r0,#0xbe
+'¿ '    bf 20    mov r0,#0xbf
+'À '    c0 20    mov r0,#0xc0
+'Á '    c1 20    mov r0,#0xc1
+'Â '    c2 20    mov r0,#0xc2
+'Ã '    c3 20    mov r0,#0xc3
+'Ä '    c4 20    mov r0,#0xc4
+'Å '    c5 20    mov r0,#0xc5
+'Æ '    c6 20    mov r0,#0xc6
+'Ç '    c7 20    mov r0,#0xc7
+'È '    c8 20    mov r0,#0xc8
+'É '    c9 20    mov r0,#0xc9
+'Ê '    ca 20    mov r0,#0xca
+'Ë '    cb 20    mov r0,#0xcb
+'Ì '    cc 20    mov r0,#0xcc
+'Í '    cd 20    mov r0,#0xcd
+'Î '    ce 20    mov r0,#0xce
+'Ï '    cf 20    mov r0,#0xcf
+'Ð '    d0 20    mov r0,#0xd0
+'Ñ '    d1 20    mov r0,#0xd1
+'Ò '    d2 20    mov r0,#0xd2
+'Ó '    d3 20    mov r0,#0xd3
+'Ô '    d4 20    mov r0,#0xd4
+'Õ '    d5 20    mov r0,#0xd5
+'Ö '    d6 20    mov r0,#0xd6
+'Ø '    d8 20    mov r0,#0xd8
+'Ù '    d9 20    mov r0,#0xd9
+'Ú '    da 20    mov r0,#0xda
+'Û '    db 20    mov r0,#0xdb
+'Ü '    dc 20    mov r0,#0xdc
+'Ý '    dd 20    mov r0,#0xdd
+'Þ '    de 20    mov r0,#0xde
+'ß '    df 20    mov r0,#0xdf
+'à '    e0 20    mov r0,#0xe0
+'á '    e1 20    mov r0,#0xe1
+'â '    e2 20    mov r0,#0xe2
+'ã '    e3 20    mov r0,#0xe3
+'ä '    e4 20    mov r0,#0xe4
+'å '    e5 20    mov r0,#0xe5
+'æ '    e6 20    mov r0,#0xe6
+'ç '    e7 20    mov r0,#0xe7
+'è '    e8 20    mov r0,#0xe8
+'é '    e9 20    mov r0,#0xe9
+'ê '    ea 20    mov r0,#0xea
+'ë '    eb 20    mov r0,#0xeb
+'ì '    ec 20    mov r0,#0xec
+'í '    ed 20    mov r0,#0xed
+'î '    ee 20    mov r0,#0xee
+'ï '    ef 20    mov r0,#0xef
+'ð '    f0 20    mov r0,#0xf0
+'ñ '    f1 20    mov r0,#0xf1
+'ò '    f2 20    mov r0,#0xf2
+'ó '    f3 20    mov r0,#0xf3
+'ô '    f4 20    mov r0,#0xf4
+'õ '    f5 20    mov r0,#0xf5
+'ö '    f6 20    mov r0,#0xf6
+'ø '    f8 20    mov r0,#0xf8
+'ù '    f9 20    mov r0,#0xf9
+'ú '    fa 20    mov r0,#0xfa
+'û '    fb 20    mov r0,#0xfb
+'ü '    fc 20    mov r0,#0xfc
+'ý '    fd 20    mov r0,#0xfd
+'þ '    fe 20    mov r0,#0xfe
+'ÿ '    ff 20    mov r0,#0xff
+' !'    20 21    mov r1,#0x20
+'!!'    21 21    mov r1,#0x21
+'+!'    2b 21    mov r1,#0x2b
+',!'    2c 21    mov r1,#0x2c
+'-!'    2d 21    mov r1,#0x2d
+'.!'    2e 21    mov r1,#0x2e
+'0!'    30 21    mov r1,#0x30
+'1!'    31 21    mov r1,#0x31
+'2!'    32 21    mov r1,#0x32
+'3!'    33 21    mov r1,#0x33
+'4!'    34 21    mov r1,#0x34
+'5!'    35 21    mov r1,#0x35
+'6!'    36 21    mov r1,#0x36
+'7!'    37 21    mov r1,#0x37
+'8!'    38 21    mov r1,#0x38
+'9!'    39 21    mov r1,#0x39
+':!'    3a 21    mov r1,#0x3a
+'?!'    3f 21    mov r1,#0x3f
+'A!'    41 21    mov r1,#0x41
+'B!'    42 21    mov r1,#0x42
+'C!'    43 21    mov r1,#0x43
+'D!'    44 21    mov r1,#0x44
+'E!'    45 21    mov r1,#0x45
+'F!'    46 21    mov r1,#0x46
+'G!'    47 21    mov r1,#0x47
+'H!'    48 21    mov r1,#0x48
+'I!'    49 21    mov r1,#0x49
+'J!'    4a 21    mov r1,#0x4a
+'K!'    4b 21    mov r1,#0x4b
+'L!'    4c 21    mov r1,#0x4c
+'M!'    4d 21    mov r1,#0x4d
+'N!'    4e 21    mov r1,#0x4e
+'O!'    4f 21    mov r1,#0x4f
+'P!'    50 21    mov r1,#0x50
+'Q!'    51 21    mov r1,#0x51
+'R!'    52 21    mov r1,#0x52
+'S!'    53 21    mov r1,#0x53
+'T!'    54 21    mov r1,#0x54
+'U!'    55 21    mov r1,#0x55
+'V!'    56 21    mov r1,#0x56
+'W!'    57 21    mov r1,#0x57
+'X!'    58 21    mov r1,#0x58
+'Y!'    59 21    mov r1,#0x59
+'Z!'    5a 21    mov r1,#0x5a
+'a!'    61 21    mov r1,#0x61
+'b!'    62 21    mov r1,#0x62
+'c!'    63 21    mov r1,#0x63
+'d!'    64 21    mov r1,#0x64
+'e!'    65 21    mov r1,#0x65
+'f!'    66 21    mov r1,#0x66
+'g!'    67 21    mov r1,#0x67
+'h!'    68 21    mov r1,#0x68
+'i!'    69 21    mov r1,#0x69
+'j!'    6a 21    mov r1,#0x6a
+'k!'    6b 21    mov r1,#0x6b
+'l!'    6c 21    mov r1,#0x6c
+'m!'    6d 21    mov r1,#0x6d
+'n!'    6e 21    mov r1,#0x6e
+'o!'    6f 21    mov r1,#0x6f
+'p!'    70 21    mov r1,#0x70
+'q!'    71 21    mov r1,#0x71
+'r!'    72 21    mov r1,#0x72
+'s!'    73 21    mov r1,#0x73
+'t!'    74 21    mov r1,#0x74
+'u!'    75 21    mov r1,#0x75
+'v!'    76 21    mov r1,#0x76
+'w!'    77 21    mov r1,#0x77
+'x!'    78 21    mov r1,#0x78
+'y!'    79 21    mov r1,#0x79
+'z!'    7a 21    mov r1,#0x7a
+'…!'    85 21    mov r1,#0x85
+'Š!'    8a 21    mov r1,#0x8a
+'Œ!'    8c 21    mov r1,#0x8c
+'Ž!'    8e 21    mov r1,#0x8e
+'‘!'    91 21    mov r1,#0x91
+'’!'    92 21    mov r1,#0x92
+'“!'    93 21    mov r1,#0x93
+'”!'    94 21    mov r1,#0x94
+'š!'    9a 21    mov r1,#0x9a
+'œ!'    9c 21    mov r1,#0x9c
+'ž!'    9e 21    mov r1,#0x9e
+'Ÿ!'    9f 21    mov r1,#0x9f
+'¡!'    a1 21    mov r1,#0xa1
+'♂!'    bd 21    mov r1,#0xbd
+'♀!'    be 21    mov r1,#0xbe
+'¿!'    bf 21    mov r1,#0xbf
+'À!'    c0 21    mov r1,#0xc0
+'Á!'    c1 21    mov r1,#0xc1
+'Â!'    c2 21    mov r1,#0xc2
+'Ã!'    c3 21    mov r1,#0xc3
+'Ä!'    c4 21    mov r1,#0xc4
+'Å!'    c5 21    mov r1,#0xc5
+'Æ!'    c6 21    mov r1,#0xc6
+'Ç!'    c7 21    mov r1,#0xc7
+'È!'    c8 21    mov r1,#0xc8
+'É!'    c9 21    mov r1,#0xc9
+'Ê!'    ca 21    mov r1,#0xca
+'Ë!'    cb 21    mov r1,#0xcb
+'Ì!'    cc 21    mov r1,#0xcc
+'Í!'    cd 21    mov r1,#0xcd
+'Î!'    ce 21    mov r1,#0xce
+'Ï!'    cf 21    mov r1,#0xcf
+'Ð!'    d0 21    mov r1,#0xd0
+'Ñ!'    d1 21    mov r1,#0xd1
+'Ò!'    d2 21    mov r1,#0xd2
+'Ó!'    d3 21    mov r1,#0xd3
+'Ô!'    d4 21    mov r1,#0xd4
+'Õ!'    d5 21    mov r1,#0xd5
+'Ö!'    d6 21    mov r1,#0xd6
+'Ø!'    d8 21    mov r1,#0xd8
+'Ù!'    d9 21    mov r1,#0xd9
+'Ú!'    da 21    mov r1,#0xda
+'Û!'    db 21    mov r1,#0xdb
+'Ü!'    dc 21    mov r1,#0xdc
+'Ý!'    dd 21    mov r1,#0xdd
+'Þ!'    de 21    mov r1,#0xde
+'ß!'    df 21    mov r1,#0xdf
+'à!'    e0 21    mov r1,#0xe0
+'á!'    e1 21    mov r1,#0xe1
+'â!'    e2 21    mov r1,#0xe2
+'ã!'    e3 21    mov r1,#0xe3
+'ä!'    e4 21    mov r1,#0xe4
+'å!'    e5 21    mov r1,#0xe5
+'æ!'    e6 21    mov r1,#0xe6
+'ç!'    e7 21    mov r1,#0xe7
+'è!'    e8 21    mov r1,#0xe8
+'é!'    e9 21    mov r1,#0xe9
+'ê!'    ea 21    mov r1,#0xea
+'ë!'    eb 21    mov r1,#0xeb
+'ì!'    ec 21    mov r1,#0xec
+'í!'    ed 21    mov r1,#0xed
+'î!'    ee 21    mov r1,#0xee
+'ï!'    ef 21    mov r1,#0xef
+'ð!'    f0 21    mov r1,#0xf0
+'ñ!'    f1 21    mov r1,#0xf1
+'ò!'    f2 21    mov r1,#0xf2
+'ó!'    f3 21    mov r1,#0xf3
+'ô!'    f4 21    mov r1,#0xf4
+'õ!'    f5 21    mov r1,#0xf5
+'ö!'    f6 21    mov r1,#0xf6
+'ø!'    f8 21    mov r1,#0xf8
+'ù!'    f9 21    mov r1,#0xf9
+'ú!'    fa 21    mov r1,#0xfa
+'û!'    fb 21    mov r1,#0xfb
+'ü!'    fc 21    mov r1,#0xfc
+'ý!'    fd 21    mov r1,#0xfd
+'þ!'    fe 21    mov r1,#0xfe
+'ÿ!'    ff 21    mov r1,#0xff
+' F'    20 46    mov r0,r4
+'!F'    21 46    mov r1,r4
+'+F'    2b 46    mov r3,r5
+',F'    2c 46    mov r4,r5
+'-F'    2d 46    mov r5,r5
+'.F'    2e 46    mov r6,r5
+'0F'    30 46    mov r0,r6
+'1F'    31 46    mov r1,r6
+'2F'    32 46    mov r2,r6
+'3F'    33 46    mov r3,r6
+'4F'    34 46    mov r4,r6
+'5F'    35 46    mov r5,r6
+'6F'    36 46    mov r6,r6
+'7F'    37 46    mov r7,r6
+'8F'    38 46    mov r0,r7
+'9F'    39 46    mov r1,r7
+':F'    3a 46    mov r2,r7
+'?F'    3f 46    mov r7,r7
+'AF'    41 46    mov r1,r8
+'BF'    42 46    mov r2,r8
+'CF'    43 46    mov r3,r8
+'DF'    44 46    mov r4,r8
+'EF'    45 46    mov r5,r8
+'FF'    46 46    mov r6,r8
+'GF'    47 46    mov r7,r8
+'HF'    48 46    mov r0,r9
+'IF'    49 46    mov r1,r9
+'JF'    4a 46    mov r2,r9
+'KF'    4b 46    mov r3,r9
+'LF'    4c 46    mov r4,r9
+'MF'    4d 46    mov r5,r9
+'NF'    4e 46    mov r6,r9
+'OF'    4f 46    mov r7,r9
+'PF'    50 46    mov r0,r10
+'QF'    51 46    mov r1,r10
+'RF'    52 46    mov r2,r10
+'SF'    53 46    mov r3,r10
+'TF'    54 46    mov r4,r10
+'UF'    55 46    mov r5,r10
+'VF'    56 46    mov r6,r10
+'WF'    57 46    mov r7,r10
+'XF'    58 46    mov r0,r11
+'YF'    59 46    mov r1,r11
+'ZF'    5a 46    mov r2,r11
+'aF'    61 46    mov r1,r12
+'bF'    62 46    mov r2,r12
+'cF'    63 46    mov r3,r12
+'dF'    64 46    mov r4,r12
+'eF'    65 46    mov r5,r12
+'fF'    66 46    mov r6,r12
+'gF'    67 46    mov r7,r12
+'hF'    68 46    mov r0,sp
+'iF'    69 46    mov r1,sp
+'jF'    6a 46    mov r2,sp
+'kF'    6b 46    mov r3,sp
+'lF'    6c 46    mov r4,sp
+'mF'    6d 46    mov r5,sp
+'nF'    6e 46    mov r6,sp
+'oF'    6f 46    mov r7,sp
+'pF'    70 46    mov r0,lr
+'qF'    71 46    mov r1,lr
+'rF'    72 46    mov r2,lr
+'sF'    73 46    mov r3,lr
+'tF'    74 46    mov r4,lr
+'uF'    75 46    mov r5,lr
+'vF'    76 46    mov r6,lr
+'wF'    77 46    mov r7,lr
+'xF'    78 46    mov r0,pc
+'yF'    79 46    mov r1,pc
+'zF'    7a 46    mov r2,pc
+'…F'    85 46    mov sp,r0
+'ŠF'    8a 46    mov r10,r1
+'ŒF'    8c 46    mov r12,r1
+'ŽF'    8e 46    mov lr,r1
+'‘F'    91 46    mov r9,r2
+'’F'    92 46    mov r10,r2
+'“F'    93 46    mov r11,r2
+'”F'    94 46    mov r12,r2
+'šF'    9a 46    mov r10,r3
+'œF'    9c 46    mov r12,r3
+'žF'    9e 46    mov lr,r3
+'ŸF'    9f 46    mov pc,r3
+'¡F'    a1 46    mov r9,r4
+'♂F'    bd 46    mov sp,r7
+'♀F'    be 46    mov lr,r7
+'¿F'    bf 46    mov pc,r7
+'ÀF'    c0 46    mov r8,r8
+'ÁF'    c1 46    mov r9,r8
+'ÂF'    c2 46    mov r10,r8
+'ÃF'    c3 46    mov r11,r8
+'ÄF'    c4 46    mov r12,r8
+'ÅF'    c5 46    mov sp,r8
+'ÆF'    c6 46    mov lr,r8
+'ÇF'    c7 46    mov pc,r8
+'ÈF'    c8 46    mov r8,r9
+'ÉF'    c9 46    mov r9,r9
+'ÊF'    ca 46    mov r10,r9
+'ËF'    cb 46    mov r11,r9
+'ÌF'    cc 46    mov r12,r9
+'ÍF'    cd 46    mov sp,r9
+'ÎF'    ce 46    mov lr,r9
+'ÏF'    cf 46    mov pc,r9
+'ÐF'    d0 46    mov r8,r10
+'ÑF'    d1 46    mov r9,r10
+'ÒF'    d2 46    mov r10,r10
+'ÓF'    d3 46    mov r11,r10
+'ÔF'    d4 46    mov r12,r10
+'ÕF'    d5 46    mov sp,r10
+'ÖF'    d6 46    mov lr,r10
+'ØF'    d8 46    mov r8,r11
+'ÙF'    d9 46    mov r9,r11
+'ÚF'    da 46    mov r10,r11
+'ÛF'    db 46    mov r11,r11
+'ÜF'    dc 46    mov r12,r11
+'ÝF'    dd 46    mov sp,r11
+'ÞF'    de 46    mov lr,r11
+'ßF'    df 46    mov pc,r11
+'àF'    e0 46    mov r8,r12
+'áF'    e1 46    mov r9,r12
+'âF'    e2 46    mov r10,r12
+'ãF'    e3 46    mov r11,r12
+'äF'    e4 46    mov r12,r12
+'åF'    e5 46    mov sp,r12
+'æF'    e6 46    mov lr,r12
+'çF'    e7 46    mov pc,r12
+'èF'    e8 46    mov r8,sp
+'éF'    e9 46    mov r9,sp
+'êF'    ea 46    mov r10,sp
+'ëF'    eb 46    mov r11,sp
+'ìF'    ec 46    mov r12,sp
+'íF'    ed 46    mov sp,sp
+'îF'    ee 46    mov lr,sp
+'ïF'    ef 46    mov pc,sp
+'ðF'    f0 46    mov r8,lr
+'ñF'    f1 46    mov r9,lr
+'òF'    f2 46    mov r10,lr
+'óF'    f3 46    mov r11,lr
+'ôF'    f4 46    mov r12,lr
+'õF'    f5 46    mov sp,lr
+'öF'    f6 46    mov lr,lr
+'øF'    f8 46    mov r8,pc
+'ùF'    f9 46    mov r9,pc
+'úF'    fa 46    mov r10,pc
+'ûF'    fb 46    mov r11,pc
+'üF'    fc 46    mov r12,pc
+'ýF'    fd 46    mov sp,pc
+'þF'    fe 46    mov lr,pc
+'ÿF'    ff 46    mov pc,pc

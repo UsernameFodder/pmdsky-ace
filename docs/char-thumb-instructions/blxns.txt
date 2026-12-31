@@ -1,0 +1,10 @@
+'”G'    94 47    blxns r2
+'œG'    9c 47    blxns r3
+'ÄG'    c4 47    blxns r8
+'ÌG'    cc 47    blxns r9
+'ÔG'    d4 47    blxns r10
+'ÜG'    dc 47    blxns r11
+'äG'    e4 47    blxns r12
+'ìG'    ec 47    blxns sp
+'ôG'    f4 47    blxns lr
+'üG'    fc 47    blxns pc

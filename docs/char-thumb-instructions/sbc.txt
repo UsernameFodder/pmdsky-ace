@@ -1,0 +1,16 @@
+'…A'    85 41    sbc r5,r0
+'ŠA'    8a 41    sbc r2,r1
+'ŒA'    8c 41    sbc r4,r1
+'ŽA'    8e 41    sbc r6,r1
+'‘A'    91 41    sbc r1,r2
+'’A'    92 41    sbc r2,r2
+'“A'    93 41    sbc r3,r2
+'”A'    94 41    sbc r4,r2
+'šA'    9a 41    sbc r2,r3
+'œA'    9c 41    sbc r4,r3
+'žA'    9e 41    sbc r6,r3
+'ŸA'    9f 41    sbc r7,r3
+'¡A'    a1 41    sbc r1,r4
+'♂A'    bd 41    sbc r5,r7
+'♀A'    be 41    sbc r6,r7
+'¿A'    bf 41    sbc r7,r7
