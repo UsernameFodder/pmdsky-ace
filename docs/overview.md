@@ -89,7 +89,7 @@ Dialogue boxes are just one type of window, which all live in a table that can h
 ========   End of table   ========
 ```
 
-What happens when you try to access window 70? The game just reads whatever data happens to be in the spot where the phantom "window 70" _would_ be if the table went that far. Data that's decidedly _not_ window-y.
+What happens when the game tries to access window 70? It just reads whatever data happens to be in the spot where the phantom "window 70" _would_ be if the table went that far. Data that's decidedly _not_ window-y.
 
 ```
 ========  Start of table  ========
@@ -136,10 +136,29 @@ What does this all mean? It means that if we set team member 31's stats precisel
 ### Jailbreaking
 At this point, we technically have ACE! But it's kind of lousy, because the team name only gives us 10 bytes to work with. Since each ARM instruction is 4 bytes, that gives us only 2 instructions. And on top of that, characters can only take specific byte values. So we can't even freely choose our instructions; we're limited to a specific subset that can be represented by character data. Our immediate goal is to "jailbreak" ourselves, so we have more room to work.
 
-Thankfully, this is easy enough. We just encode instructions that jump to a better place in memory that's larger, but we still have control over. At the same time, we use a feature of the CPU to swap to "Thumb" mode, so that subsequent instructions can be written more efficiently (in just 2 bytes rather than 4 bytes). In the main setup, the "better place" we jump to is a 160-byte contiguous region of memory where the names of friends in the player's Nintendo WFC friend roster (i.e., from friend codes) are stored.
+Thankfully, this is easy enough. We just encode instructions that jump to a better place in memory that's larger, but we still have control over. In the main setup, the "better place" we jump to is a 160-byte contiguous region of memory where the names of friends in the player's Nintendo WFC friend roster (i.e., from friend codes) are stored.
 
 The details here are unimportant. In the main setup, just know that the this is accomplished by setting the team name to "p92åžýÿê", alongside setting specific friend codes in the second and third slots in the friend roster. See the different [stage 0 escape payloads](../exploits/stage0_escapes/) if you're interested in the details.
 
 ## Stage 1: Input decoder
+At this point, we have better ACE, but we're still limited. In the main setup, writing programs in friend names is [limited in instruction set](char-thumb-instructions/) (since they're still character bytes) and limited in length (since the friend roster is limited to 16 friends). There are other setups to escape into different memory regions, but they all have some sort of limitation, whether it's restrictions in what we can write, or difficulty in actually setting up the bytes in normal gameplay.
+
+So, our goal now is to write a program that lets us jailbreak ourselves even further; this time with the more ambitious goal of being able to write truly arbitrary byte values to some spot in memory, and execute them as instructions.
+
+There are different ways to do this. Here, we'll talk about one of the most important types of decoders: the nickname decoder ("NicknACE"). For the full details on other decoders, see the [stage 1 primary payloads](../exploits/stage1_primary_payloads/).
+
+### NicknACE
+Team member nicknames are fairly easy to control, and there are lots of them to work with, but as previously mentioned, character data only lets us write a subset of all possible byte values from 0-255. How can we get around this limitation?
+
+Let's say we want to create the byte value 0x0. There's no characters that correspond to that byte value. But if we add two different character values, say `a` (0x61) and `Ÿ` (0x9F), we get the two-byte value 0x100. If we just look at the least significant byte (equivalent to taking the sum modulo 256), that gives us our target 0x0. As it turns out, 0x0 isn't special; by summing two characters and taking the least significant byte, we can get any byte value from 0-255. This is the key insight behind nicknACE.
+
+Since each team member name has 10 characters and we need two characters per target byte, we pair up characters within each name to be summed. For example, we can encode the output byte sequence of `0x0`, `0x1`, `0x2`, `0x3`, `0x4` as the nickname "ababcŸŸ¡¡¡", because `a + Ÿ -> 0x0`, `b + Ÿ -> 0x1`, `a + ¡ -> 0x2`, `b + ¡ -> 0x3`, and `c + ¡ -> 0x4`.
+
+The only thing left to figure out is where to write the output payload to. Thankfully, this has an easy solution. The EoS hacking community has known for a long time that there's a large unused memory region, which we now call [overlay 36](https://wiki.skytemple.org/index.php/Extra_Overlay_Areas). So we can pretty much always just write our "payload" there, and then execute the program once we're done writing it.
 
 ## Stage 2: ACE payload
+Now we truly have ACE. With proper setup, we can write arbitrary programs, encode it as a "payload" in-game (e.g., by setting team member nicknames) that our decoder program will decode into the free overlay 36 memory region and execute as code when we trigger the glitch in Luminous Spring.
+
+There's one more thing worth mentioning: the game still thinks we're in Luminous Spring! That's where this all started, after all. Depending on what the ACE payload does, maybe this doesn't matter. But many useful payloads (e.g., the credits warp payload used in speedruns), want to modify the game state and then return to normal gameplay, and that can't be done if we're stuck in Luminous Spring.
+
+Thankfully, exiting Luminous Spring cleanly is very easy. The code is structured so that if you set a single "state" variable to a specific value (0x6), the whole thing exits and kicks the player back to the Crossroads. So as long as the payload sets that value and then returns the initial escape point (the part of the Luminous Spring code where the function pointer was called), gameplay can continue as normal.

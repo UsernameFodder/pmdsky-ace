@@ -13,6 +13,3 @@ Sections are organized loosely from least advanced to most advanced. Those with 
 ## C-strings and null-termination
 
 ## How CPUs read and execute instructions
-
-## Symbols
-
