@@ -115,7 +115,7 @@ Since the data is actually from the team member at index 31, this means that som
 ```
 What the game sees, window 70: | Pointer to dialogue box data  |
                                |  48   |  11   |   5   |   2   |
-Actual data, team member 31:   |  Atk  |  SpA  |  Def  |  SpD  |
+  Actual data, team member 31: |  Atk  |  SpA  |  Def  |  SpD  |
 ```
 
 So, what does the game do with this pointer? It turns out that the dialogue box structure holds a different pointer, this time to a _function_ address. The game normally calls the function by jumping to the address encoded in this pointer, and executing whatever is there as code.
