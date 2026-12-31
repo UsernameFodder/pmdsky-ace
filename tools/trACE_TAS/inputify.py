@@ -6,7 +6,7 @@ process = Popen(["armips", "payload.asm"])
 exit_code = process.wait()
 assert exit_code == 0, f"Payload failed to compile! armips failed with code {exit_code}"
 
-with open("Input Log-Header.txt", "r") as f:
+with open("Input_Log_Header.txt", "r") as f:
     input_log = f.read()
 with open("payload.bin", "rb") as f:
     while True:
