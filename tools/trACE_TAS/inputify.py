@@ -45,5 +45,5 @@ with open("Input Log.txt", "w") as f:
 with ZipFile('payload.bk2', 'w') as f:
     f.write('Input Log.txt')
     f.write('Header.txt')
-    f.write('MovieSaveRam.bin')
+    f.write('MovieSaveRam.bin.zst')
     f.write('SyncSettings.json')
