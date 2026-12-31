@@ -1,0 +1,11 @@
+MovieVersion BizHawk v2.0.0
+Author Chesyon
+StartsFromSaveRam True
+Core MelonDS
+Platform NDS
+emuVersion Version 2.11.1
+OriginalEmuVersion Version 2.11.1
+GameName Pokemon Mystery Dungeon - Explorers of Sky (USA)
+SHA1 10AF6A1A4D90FFB48BFB6C444324F7FD
+rerecordCount 125
+
