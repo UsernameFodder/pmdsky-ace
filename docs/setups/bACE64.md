@@ -4,6 +4,12 @@ This file documents the setup required for general purpose Explorers of Sky payl
 
 **ACE is only possible on the North American (NA/US) version of EoS, which has the Luminous Spring 10-character softlock glitch.**
 
+## Source Code
+- Escape Sequence: cannot corrupt friend code data!
+- Primary: mACE.asm
+- Secondary: bACE64.asm
+- Tertiary: Any other secondary!
+
 ## How It Works
 - Recruit #1 triggers the 10-character overflow by evolving
 - Recruit #2's level at first evolution overwrites data to seed the ACE exploit when Recruit #1 evolves
