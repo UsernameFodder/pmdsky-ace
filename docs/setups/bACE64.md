@@ -9,6 +9,8 @@ This file documents the setup required for general purpose Explorers of Sky payl
 - Primary: mACE.asm
 - Secondary: bACE64.asm
 - Tertiary: Any other secondary!
+## Tools
+- bACE64_checker.py: Displays friend code data, and synthesizes bACE64.asm with another secondary payload.
 
 ## How It Works
 - Recruit #1 triggers the 10-character overflow by evolving
