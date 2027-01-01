@@ -15,7 +15,7 @@ CORRUPTED_BYTES_TABLE = [
     [0xD4,0xD4-0xD4+1],
     [0xEC,0xEC-0xEC+1],
     [0x104,0x104-0x104+1],
-    [0x128,TEXT_STRING_RESTORE_SIZE],# Standard back out of menu
+    [0x128,TEXT_STRING_RESTORE_SIZE],
 ]
 
 
