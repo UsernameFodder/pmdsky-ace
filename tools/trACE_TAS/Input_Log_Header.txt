@@ -2080,3 +2080,4 @@ LogKey:#Touch X|Touch Y|Mic Volume|GBA Light Sensor|Up|Down|Left|Right|Start|Sel
 |    0,    0,  100,    0,.................|
 |    0,    0,  100,    0,.................|
 |    0,    0,  100,    0,.................|
+|    0,    0,  100,    0,.................|
